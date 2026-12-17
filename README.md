@@ -4,7 +4,7 @@ This is a test project for [hotdoc](https://github.com/hotdoc/hotdoc).
 Its purpose is to exercise as many of hotdoc's capabilities in as little
 code as possible.
 
-The reference output is visible at <https://people.collabora.com/~meh/test_hotdoc/index.html>
+The reference output is visible at <https://hotdoc.github.io/test_hotdoc/>
 
 ## Building it
 
